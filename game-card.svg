@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <style>
+    .d { font-family: 'Big Shoulders Display', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; text-transform: uppercase; }
+    .b { font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif; }
+    .ln { fill: none; stroke: #7A5B2E; stroke-width: 4; }
+  </style>
+  <rect width="1200" height="675" fill="#0E1B2C"/>
+  <!-- court -->
+  <g transform="translate(700 40)">
+    <rect width="460" height="595" rx="10" fill="#E8D2A6"/>
+    <g transform="translate(-20 0) scale(1)">
+      <rect x="170" y="0" width="160" height="190" fill="#1D4E8F" opacity="0.22"/>
+      <rect class="ln" x="170" y="0" width="160" height="190"/>
+      <path class="ln" d="M190 190 A60 60 0 0 0 310 190"/>
+      <path class="ln" d="M30 0 V140 A237.5 237.5 0 0 0 470 140 V0"/>
+      <path class="ln" d="M210 52 A40 40 0 0 0 290 52"/>
+      <circle cx="250" cy="52" r="10" fill="none" stroke="#E2562B" stroke-width="4"/>
+      <circle cx="250" cy="112" r="20" fill="#8A96A6" stroke="#E8D2A6" stroke-width="4"/>
+      <circle cx="130" cy="230" r="20" fill="#1D4E8F" stroke="#E8D2A6" stroke-width="4"/>
+      <circle cx="400" cy="330" r="20" fill="#E2562B" stroke="#E8D2A6" stroke-width="4"/>
+      <circle cx="250" cy="500" r="20" fill="#7A3FC4" stroke="#E8D2A6" stroke-width="4"/>
+      <text class="b" x="250" y="560" text-anchor="middle" font-size="20" font-weight="700" fill="#7A5B2E" letter-spacing="3">LOGO SHOT</text>
+    </g>
+  </g>
+  <!-- text -->
+  <text class="d" x="60" y="150" font-size="132" fill="#FFFFFF">Deep</text>
+  <text class="d" x="60" y="275" font-size="132" fill="#E2562B">Bench</text>
+  <text class="b" x="64" y="335" font-size="30" font-weight="600" fill="#E7EDF5">NBA trivia where the rarest</text>
+  <text class="b" x="64" y="373" font-size="30" font-weight="600" fill="#E7EDF5">correct answer scores the most.</text>
+  <g class="b" font-size="22" fill="#90A1B7">
+    <text x="64" y="440">7 prompts a day · 24-second shot clock</text>
+    <text x="64" y="474">15 prompts · 332 accepted answers</text>
+    <text x="64" y="508">Facts through the 2025-26 season</text>
+  </g>
+  <g class="d" font-size="24" font-weight="800">
+    <rect x="64" y="560" width="14" height="14" fill="#8A96A6"/><text x="86" y="575" fill="#E7EDF5">Layup</text>
+    <rect x="176" y="560" width="14" height="14" fill="#6C9BE0"/><text x="198" y="575" fill="#E7EDF5">Mid-range</text>
+    <rect x="330" y="560" width="14" height="14" fill="#FF7A48"/><text x="352" y="575" fill="#E7EDF5">Three</text>
+    <rect x="436" y="560" width="14" height="14" fill="#B48AF0"/><text x="458" y="575" fill="#E7EDF5">Logo shot</text>
+  </g>
+  <text class="b" x="64" y="630" font-size="18" fill="#56677D">Common answer → rare answer</text>
+</svg>
